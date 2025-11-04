@@ -2,7 +2,7 @@ const { GoogleGenerativeAI } = require('@google/generative-ai');
 const { buildTodoParserPrompt } = require('../utils/prompt.js');
 
 // Initialize Gemini AI
-const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY || "AIzaSyC1Wq7USgvX2kK1uhpUYMTAsM9DLVu0J8Q");
+const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
 
 /**
  * Parse natural language text into structured todo data using Gemini AI

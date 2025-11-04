@@ -16,5 +16,11 @@
     "title": "Learn HTML CSS",
     "description": "[Task Details]\n- Goal: Prepare for web development and next semester exam\n- Technologies: HTML and CSS\n- Timeframe: This month\n\n[AI Suggestions]\n- Start with HTML fundamentals, then move to CSS for styling.\n- Focus on semantic HTML and CSS layout techniques (Flexbox, Grid).\n- Practice building small projects and responsive designs.\n- Use online resources like MDN and freeCodeCamp.\n- Prioritize understanding core concepts over memorizing syntax.\n\n[Mini Roadmap]\nStep 1: Complete HTML fundamentals (tags, attributes, structure).\nStep 2: Learn CSS basics (selectors, properties, box model).\nStep 3: Practice layouts with Flexbox and CSS Grid.\nStep 4: Build several small projects to apply knowledge.",
     "date": "2025-11-30"
+  },
+  {
+    "id": 1762222749440,
+    "title": "Finish project report",
+    "description": "Deadline: end of week",
+    "date": "2025-11-09"
   }
 ]
