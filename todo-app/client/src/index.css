@@ -1,0 +1,90 @@
+/* Todo description markdown styling */
+.todo-description {
+  line-height: 1.6;
+}
+
+.todo-description h1,
+.todo-description h2,
+.todo-description h3,
+.todo-description h4,
+.todo-description h5,
+.todo-description h6 {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.todo-description h1 { font-size: 1.2rem; }
+.todo-description h2 { font-size: 1.1rem; }
+.todo-description h3 { font-size: 1rem; }
+.todo-description h4 { font-size: 0.95rem; }
+
+.todo-description p {
+  margin-bottom: 0.5rem;
+}
+
+.todo-description ul,
+.todo-description ol {
+  margin-left: 1.25rem;
+  margin-bottom: 0.5rem;
+  padding-left: 0.5rem;
+}
+
+.todo-description li {
+  margin-bottom: 0.25rem;
+}
+
+.todo-description strong {
+  font-weight: 600;
+  color: inherit;
+}
+
+.todo-description em {
+  font-style: italic;
+}
+
+.todo-description code {
+  background-color: #f5f5f5;
+  padding: 0.125rem 0.25rem;
+  border-radius: 0.25rem;
+  font-size: 0.875em;
+  font-family: 'Courier New', monospace;
+}
+
+.todo-description pre {
+  background-color: #f5f5f5;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  overflow-x: auto;
+  margin-bottom: 0.5rem;
+}
+
+.todo-description pre code {
+  background-color: transparent;
+  padding: 0;
+}
+
+.todo-description blockquote {
+  border-left: 3px solid #dee2e6;
+  padding-left: 0.75rem;
+  margin-left: 0;
+  margin-bottom: 0.5rem;
+  color: #6c757d;
+}
+
+.todo-description hr {
+  margin: 0.5rem 0;
+  border-color: #dee2e6;
+}
+
+/* Section headers in PRO tier descriptions */
+.todo-description p:has(strong:only-child) {
+  margin-top: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+/* Make the first section header have less top margin */
+.todo-description > p:first-child {
+  margin-top: 0;
+}
+

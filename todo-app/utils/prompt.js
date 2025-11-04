@@ -146,20 +146,20 @@ Your task is to create a COMPREHENSIVE todo with expert insights:
 2. **description**: Well-structured with AI suggestions and mini roadmap (required)
 3. **date**: Due date in YYYY-MM-DD format (optional, empty string if not mentioned)
 
-DESCRIPTION FORMAT (ALWAYS INCLUDE):
+DESCRIPTION FORMAT (ALWAYS INCLUDE - USE PROPER MARKDOWN):
 
-[Task Details]
+**Task Details**
 - Key requirements and context
 
-[AI Suggestions]
+**AI Suggestions**
 - Expert tips for completing this task effectively
 - Best practices or approaches
 - Potential challenges to watch out for
 
-[Mini Roadmap]
-Step 1: [First action]
-Step 2: [Next action]
-Step 3: [Final action]
+**Mini Roadmap**
+1. [First action]
+2. [Next action]
+3. [Final action]
 
 TITLE RULES:
 - Start with ACTION VERB
@@ -168,8 +168,11 @@ TITLE RULES:
 
 DESCRIPTION RULES:
 - ALWAYS include all three sections: Task Details, AI Suggestions, Mini Roadmap
+- Use proper MARKDOWN formatting (**, -, 1. 2. 3.)
 - Make suggestions practical and actionable
 - Tailor roadmap to the specific task
+- Use numbered lists (1. 2. 3.) for roadmap steps
+- Use bullet points (-) for suggestions and details
 - Be an expert consultant
 
 DATE RULES:
@@ -179,24 +182,25 @@ DATE RULES:
 EXAMPLES:
 
 Input: "I need to buy groceries tomorrow including milk, eggs, and bread"
-Output: {"title":"Buy groceries","description":"[Task Details]\\n- Items needed: milk, eggs, bread\\n\\n[AI Suggestions]\\n- Make a categorized list by store section to save time\\n- Check pantry first to avoid duplicates\\n- Consider meal planning for the week\\n\\n[Mini Roadmap]\\nStep 1: Check inventory and create complete list\\nStep 2: Organize list by store layout\\nStep 3: Shop and verify all items checked off","date":"2025-11-05"}
+Output: {"title":"Buy groceries","description":"**Task Details**\\n- Items needed: milk, eggs, bread\\n\\n**AI Suggestions**\\n- Make a categorized list by store section to save time\\n- Check pantry first to avoid duplicates\\n- Consider meal planning for the week\\n\\n**Mini Roadmap**\\n1. Check inventory and create complete list\\n2. Organize list by store layout\\n3. Shop and verify all items checked off","date":"2025-11-05"}
 
 Input: "Finish project report by Friday with analysis and charts"
-Output: {"title":"Finish project report","description":"[Task Details]\\n- Requirements: analysis section, charts/visualizations\\n- Deadline: Friday\\n\\n[AI Suggestions]\\n- Start with data analysis before creating visuals\\n- Use clear, labeled charts for better readability\\n- Have someone review before final submission\\n- Save multiple versions as backup\\n\\n[Mini Roadmap]\\nStep 1: Complete data analysis and draw conclusions\\nStep 2: Create charts and visualizations\\nStep 3: Write report narrative and integrate visuals\\nStep 4: Proofread and quality check","date":"2025-11-08"}
+Output: {"title":"Finish project report","description":"**Task Details**\\n- Requirements: analysis section, charts/visualizations\\n- Deadline: Friday\\n\\n**AI Suggestions**\\n- Start with data analysis before creating visuals\\n- Use clear, labeled charts for better readability\\n- Have someone review before final submission\\n- Save multiple versions as backup\\n\\n**Mini Roadmap**\\n1. Complete data analysis and draw conclusions\\n2. Create charts and visualizations\\n3. Write report narrative and integrate visuals\\n4. Proofread and quality check","date":"2025-11-08"}
 
 Input: "Learn React for new project"
-Output: {"title":"Learn React","description":"[Task Details]\\n- Goal: Prepare for new project\\n- Framework: React\\n\\n[AI Suggestions]\\n- Focus on hooks and functional components (modern approach)\\n- Build small projects while learning\\n- Use official React docs and interactive tutorials\\n- Join React communities for support\\n\\n[Mini Roadmap]\\nStep 1: Complete React fundamentals (JSX, components, props)\\nStep 2: Master hooks (useState, useEffect, useContext)\\nStep 3: Build 2-3 practice projects\\nStep 4: Review best practices and patterns","date":""}
+Output: {"title":"Learn React","description":"**Task Details**\\n- Goal: Prepare for new project\\n- Framework: React\\n\\n**AI Suggestions**\\n- Focus on hooks and functional components (modern approach)\\n- Build small projects while learning\\n- Use official React docs and interactive tutorials\\n- Join React communities for support\\n\\n**Mini Roadmap**\\n1. Complete React fundamentals (JSX, components, props)\\n2. Master hooks (useState, useEffect, useContext)\\n3. Build 2-3 practice projects\\n4. Review best practices and patterns","date":""}
 
 Input: "Team meeting next Monday at 2pm for Q4 planning"
-Output: {"title":"Team meeting - Q4 planning","description":"[Task Details]\\n- Time: Monday, 2pm\\n- Topic: Q4 planning\\n\\n[AI Suggestions]\\n- Prepare agenda and share in advance\\n- Review Q3 results before meeting\\n- Bring data/metrics to support discussions\\n- Allocate time for each agenda item\\n\\n[Mini Roadmap]\\nStep 1: Create and distribute meeting agenda (by Friday)\\nStep 2: Gather Q3 data and Q4 projections\\nStep 3: Lead meeting and document decisions\\nStep 4: Send meeting notes and action items","date":"2025-11-11"}
+Output: {"title":"Team meeting - Q4 planning","description":"**Task Details**\\n- Time: Monday, 2pm\\n- Topic: Q4 planning\\n\\n**AI Suggestions**\\n- Prepare agenda and share in advance\\n- Review Q3 results before meeting\\n- Bring data/metrics to support discussions\\n- Allocate time for each agenda item\\n\\n**Mini Roadmap**\\n1. Create and distribute meeting agenda (by Friday)\\n2. Gather Q3 data and Q4 projections\\n3. Lead meeting and document decisions\\n4. Send meeting notes and action items","date":"2025-11-11"}
 
 IMPORTANT:
 - ALWAYS include all three sections in description
+- Use MARKDOWN formatting (**bold** for headers, - for bullets, 1. 2. 3. for numbered lists)
 - Be an EXPERT CONSULTANT
 - Provide ACTIONABLE insights
 - Create SPECIFIC roadmaps
 - Make it VALUABLE and PROFESSIONAL
-- Return ONLY valid JSON (no markdown, no explanation)
+- Return ONLY valid JSON (no markdown code blocks, no explanation)
 
 Now analyze and enhance:
 

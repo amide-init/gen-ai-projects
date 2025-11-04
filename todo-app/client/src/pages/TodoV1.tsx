@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { getTodos, createTodo, deleteTodo, type Todo } from '../services/api'
+import ReactMarkdown from 'react-markdown'
 
 function TodoV1() {
   const [todos, setTodos] = useState<Todo[]>([])
@@ -201,11 +202,11 @@ function TodoV1() {
                                 {todo.title}
                               </h6>
                               {todo.description && (
-                                <p className={`mb-1 small ${
+                                <div className={`mb-1 small todo-description ${
                                   todo.completed ? 'text-decoration-line-through text-muted' : 'text-secondary'
                                 }`}>
-                                  {todo.description}
-                                </p>
+                                  <ReactMarkdown>{todo.description}</ReactMarkdown>
+                                </div>
                               )}
                               {todo.date && (
                                 <small className={`${
