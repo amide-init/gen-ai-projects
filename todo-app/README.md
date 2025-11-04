@@ -97,10 +97,23 @@ cd client && npm run dev
 
 The backend exposes the following REST API endpoints:
 
+### Standard CRUD Endpoints
 - `GET /todos` - Get all todos
 - `POST /todos` - Create a new todo
 - `PUT /todos/:id` - Update a todo
 - `DELETE /todos/:id` - Delete a todo
+
+### AI-Powered Endpoint 🤖
+- `POST /todos/v2` - Create a todo using AI (parses natural language text)
+
+**Example AI Usage:**
+```bash
+curl -X POST http://localhost:3000/todos/v2 \
+  -H "Content-Type: application/json" \
+  -d '{"text": "Buy groceries tomorrow including milk and eggs"}'
+```
+
+See [AI_ENDPOINT.md](./AI_ENDPOINT.md) for detailed AI endpoint documentation.
 
 ### Example API Request
 
@@ -116,6 +129,13 @@ curl -X POST http://localhost:3000/todos \
 ```
 
 ## Environment Variables
+
+### Backend (.env in root folder)
+```env
+GEMINI_API_KEY=your_gemini_api_key_here
+```
+
+Get your Gemini API key from: https://aistudio.google.com/app/apikey
 
 ### Frontend (.env in client folder)
 ```env
