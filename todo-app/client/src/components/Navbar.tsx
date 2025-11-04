@@ -1,11 +1,15 @@
+import { Link, useLocation } from 'react-router-dom'
+
 function Navbar() {
+  const location = useLocation()
+
   return (
     <nav className="navbar navbar-expand-lg navbar-light shadow-sm sticky-top">
       <div className="container-fluid px-4">
-        <a className="navbar-brand fw-bold" href="#">
+        <Link className="navbar-brand fw-bold" to="/">
           <i className="bi bi-check2-square me-2"></i>
           Todo Application
-        </a>
+        </Link>
         <button 
           className="navbar-toggler" 
           type="button" 
@@ -17,10 +21,22 @@ function Navbar() {
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav ms-auto">
             <li className="nav-item">
-              <a className="nav-link active" href="#">Home</a>
+              <Link 
+                className={`nav-link ${location.pathname === '/v1/todo' ? 'active' : ''}`} 
+                to="/v1/todo"
+              >
+                <i className="bi bi-list-task me-1"></i>
+                V1 Todo
+              </Link>
             </li>
             <li className="nav-item">
-              <a className="nav-link" href="#">About</a>
+              <Link 
+                className={`nav-link ${location.pathname === '/v2/todo' ? 'active' : ''}`} 
+                to="/v2/todo"
+              >
+                <i className="bi bi-magic me-1"></i>
+                V2 AI Todo
+              </Link>
             </li>
           </ul>
         </div>
