@@ -1,14 +1,26 @@
 [
   {
-    "id": 1762220893221,
-    "title": "Learn html css",
-    "description": "Try to make some basic project too",
-    "date": "2025-11-11"
-  },
-  {
     "id": 1762220975187,
     "title": "Wrap up shopping",
     "description": "As i will go to us trip next month , i guess need to follow with my friend , add a reminder here",
     "date": ""
+  },
+  {
+    "id": 1762222043475,
+    "title": "learn html css",
+    "description": "for web development in this month for next semester exam",
+    "date": ""
+  },
+  {
+    "id": 1762222056266,
+    "title": "Learn HTML/CSS",
+    "description": "For web development, prepare for next semester exam",
+    "date": "2025-11-30"
+  },
+  {
+    "id": 1762222071151,
+    "title": "Learn HTML CSS",
+    "description": "[Task Details]\n- Goal: Prepare for web development and next semester exam\n- Technologies: HTML and CSS\n- Timeframe: This month\n\n[AI Suggestions]\n- Start with HTML fundamentals, then move to CSS for styling.\n- Focus on semantic HTML and CSS layout techniques (Flexbox, Grid).\n- Practice building small projects and responsive designs.\n- Use online resources like MDN and freeCodeCamp.\n- Prioritize understanding core concepts over memorizing syntax.\n\n[Mini Roadmap]\nStep 1: Complete HTML fundamentals (tags, attributes, structure).\nStep 2: Learn CSS basics (selectors, properties, box model).\nStep 3: Practice layouts with Flexbox and CSS Grid.\nStep 4: Build several small projects to apply knowledge.",
+    "date": "2025-11-30"
   }
 ]

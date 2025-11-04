@@ -78,14 +78,14 @@ export const deleteTodo = async (id: number): Promise<void> => {
 };
 
 // Create a todo using AI (V2 endpoint)
-export const createTodoWithAI = async (text: string): Promise<Todo> => {
+export const createTodoWithAI = async (text: string, tier: string = 'go'): Promise<Todo> => {
   try {
     const response = await fetch(`${API_BASE_URL}/todos/v2`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
       },
-      body: JSON.stringify({ text }),
+      body: JSON.stringify({ text, tier }),
     });
     if (!response.ok) {
       throw new Error('Failed to create todo with AI');

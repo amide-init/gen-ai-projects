@@ -4,6 +4,7 @@ import { getTodos, createTodoWithAI, deleteTodo, type Todo } from '../services/a
 function TodoV2() {
   const [todos, setTodos] = useState<Todo[]>([])
   const [text, setText] = useState('')
+  const [tier, setTier] = useState<'go' | 'plus' | 'pro'>('go')
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
 
@@ -37,7 +38,7 @@ function TodoV2() {
     try {
       setLoading(true)
       setError('')
-      const newTodo = await createTodoWithAI(text)
+      const newTodo = await createTodoWithAI(text, tier)
       setTodos([...todos, { ...newTodo, completed: false }])
       setText('')
     } catch (err) {
@@ -113,6 +114,62 @@ function TodoV2() {
 
               {/* AI Input Form */}
               <form onSubmit={handleAddTodo} className="mb-4">
+                {/* AI Tier Selection */}
+                <div className="mb-3">
+                  <label className="form-label fw-bold">
+                    <i className="bi bi-stars me-2"></i>
+                    AI Power Level
+                  </label>
+                  <div className="btn-group w-100" role="group">
+                    <input
+                      type="radio"
+                      className="btn-check"
+                      name="tier"
+                      id="tierGo"
+                      checked={tier === 'go'}
+                      onChange={() => setTier('go')}
+                    />
+                    <label className="btn btn-outline-primary" htmlFor="tierGo">
+                      <i className="bi bi-lightning me-1"></i>
+                      GO
+                      <small className="d-block" style={{ fontSize: '0.7rem' }}>Simple & Fast</small>
+                    </label>
+
+                    <input
+                      type="radio"
+                      className="btn-check"
+                      name="tier"
+                      id="tierPlus"
+                      checked={tier === 'plus'}
+                      onChange={() => setTier('plus')}
+                    />
+                    <label className="btn btn-outline-primary" htmlFor="tierPlus">
+                      <i className="bi bi-plus-circle me-1"></i>
+                      PLUS
+                      <small className="d-block" style={{ fontSize: '0.7rem' }}>Optimized</small>
+                    </label>
+
+                    <input
+                      type="radio"
+                      className="btn-check"
+                      name="tier"
+                      id="tierPro"
+                      checked={tier === 'pro'}
+                      onChange={() => setTier('pro')}
+                    />
+                    <label className="btn btn-outline-primary" htmlFor="tierPro">
+                      <i className="bi bi-star me-1"></i>
+                      PRO
+                      <small className="d-block" style={{ fontSize: '0.7rem' }}>Expert + Roadmap</small>
+                    </label>
+                  </div>
+                  <small className="text-muted d-block mt-2">
+                    {tier === 'go' && '⚡ Quick extraction of title, description, and date'}
+                    {tier === 'plus' && '✨ Optimized titles and structured descriptions'}
+                    {tier === 'pro' && '🌟 Expert suggestions with actionable mini roadmap'}
+                  </small>
+                </div>
+
                 <div className="mb-3">
                   <label htmlFor="todoText" className="form-label fw-bold">
                     <i className="bi bi-chat-dots me-2"></i>

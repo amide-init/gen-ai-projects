@@ -23,15 +23,19 @@ const writeTodos = (todos) => {
 // POST - Create a new todo using AI parsing
 router.post('/', async (req, res) => {
   try {
-    const { text } = req.body;
+    const { text, tier } = req.body;
 
     if (!text || text.trim() === '') {
       return res.status(400).json({ error: 'Text is required' });
     }
 
+    // Validate tier (default to 'go' if not provided or invalid)
+    const validTiers = ['go', 'plus', 'pro'];
+    const selectedTier = tier && validTiers.includes(tier.toLowerCase()) ? tier.toLowerCase() : 'go';
+
     // Use Gemini AI to parse the text into structured todo
-    console.log('Parsing todo text with AI:', text);
-    const parsedTodo = await parseTodoWithAI(text);
+    console.log(`Parsing todo text with AI (${selectedTier} tier):`, text);
+    const parsedTodo = await parseTodoWithAI(text, selectedTier);
     console.log('AI parsed result:', parsedTodo);
 
     // Read existing todos
@@ -52,7 +56,8 @@ router.post('/', async (req, res) => {
     res.status(201).json({
       success: true,
       todo: newTodo,
-      originalText: text
+      originalText: text,
+      tier: selectedTier
     });
   } catch (error) {
     console.error('Error creating todo with AI:', error);
